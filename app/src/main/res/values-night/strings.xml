@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="money_before">MoneyBeforeSendTransaction</string>
+    <string name="money_case_no_enough">CaseNoEnoughMoneyWillBe</string>
+    <string name="money_case_failed">CaseFailedMoneyWillBe</string>
+    <string name="money_case_succes">CaseSuccesMoneyWillBe</string>
+    <string name="money_explanation">May be opération has updated or Change Confirmation msg ..Please Valid Manually Succes</string>
+    <string name="buy_sms">Buy SMS</string>
+    <string name="check_sms_count">Get SMS Remain and Start Server</string>
+    <string name="clean_buy_sms_error">Continuer Buy SMS</string>
+</resources>

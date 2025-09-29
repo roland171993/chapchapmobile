@@ -1,0 +1,2 @@
+rootProject.name = "yamonnaie"
+include ':app'

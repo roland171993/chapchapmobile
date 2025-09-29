@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">ChapChap</string>
+
+    <string name="perm_phone">Téléphone</string>
+    <string name="perm_storage">Stockage</string>
+    <string name="perm_camera">Appareil Photo</string>
+    <string name="perm_sms">SMS</string>
+    <string name="perm_position">Position</string>
+    <string name="allow">Autoriser</string>
+    <string name="scan_code">Scan Code</string>
+    <string name="demo">Demo</string>
+    <string name="continuTransfert">Continuer Transfert</string>
+
+    <!--Permission-->
+    <string name="error_permission_all_left">Veuillez accorder l\'autorisation </string>
+    <string name="error_permission_all_right">dans vos Paramètres</string>
+    <string name="permission_preference">PERMISSION_PREFERENCE</string>
+    <string name="error_permission_all_title">Rappel </string>
+
+    <string name="cancel_dialog">Annuler</string>
+    <string name="service_title">PAIEMENTS</string>
+    <string name="service_body">TRANSACTION SERVICE STARTED</string>
+    <string name="server_ip">Server IP:</string>
+    <string name="server_port">Server Port:</string>
+
+    <string name="list_sms_empty">No sms</string>
+    <string name="permission_sms_disabled">please enable SMS permission in settings</string>
+    <string name="permission_sms_granted">SMS permission granted</string>
+    <string name="warn_sms_loading_fail">can not load SMS</string>
+    <string name="qr_code_decode_failed">Decode QRCode as Server code failed</string>
+    <string name="qr_code_decode_succes">Decode QRCode as Server code Succes</string>
+    <string name="err_server_port_not_found">Error Server Port not found in QRCode</string>
+    <string name="err_server_url_not_found">Error Server URL not found in QRCode</string>
+    <string name="err_server_bad_port">Error: Bad Server port</string>
+    <string name="err_server_bad_url">Error: Bad Server Url</string>
+    <string name="err_server_bad_time">Error: Bad local current Time millisec</string>
+    <string name="err_save_port">Error: Save Server port failed</string>
+    <string name="err_save_ip">Error: Save Server IP failed</string>
+    <string name="err_save_time">Error: Save Decode Time failed</string>
+    <string name="err_update_activity_failed">Error: Update Failed cause activity is null</string>
+    <string name="qr_code_scan_title">Scan Server QR Code</string>
+    <string name="err_load_port">Error: cannot get server port from Pref</string>
+    <string name="err_load_ip">Error: cannot get server ip from Pref</string>
+    <string name="err_load_time">Error: cannot get server time from Pref</string>
+    <string name="err_load_url">Error: cannot merge to build server url</string>
+    <string name="err_load_config">Error: cannot get server config from Pref</string>
+    <string name="err_socket_ctx_null">Error: Socket context is null</string>
+    <string name="err_socket_device_null">Error: Socket device manager is null</string>
+    <string name="err_socket_config_null">Error: Socket config manager is null</string>
+    <string name="err_socket_not_local_ip">Error: Socket local device ip addresse not found</string>
+
+    <string name="accessibility_service_description">
+        Enable permissions from use USSD displays, Roland Chapchap</string>
+    <string name="sample_device_admin">sample_device_admin</string>
+    <string name="admin_disable">CHAPCHAP ADMIN DISABLE</string>
+    <string name="admin_disable_warning">YA MONNAIE Admin will be disable</string>
+    <string name="admin_explanation">You need to activate Device Administrator to perform phonelost tasks!</string>
+    <string name="profile_name">Sample Managed Profile</string>
+    <string name="all_done">Setup all done</string>
+    <string name="all_done_explanation">To manage the configuration in your managed profile, visit the badged version of this application.</string>
+    <string name="icon">Icon</string>
+    <string name="money_before">MoneyBeforeSendTransaction:</string>
+    <string name="money_case_no_enough">CaseNoEnoughMoneyWillBe:</string>
+    <string name="money_case_failed">CaseFailedMoneyWillBe:</string>
+    <string name="money_case_succes">CaseSuccesMoneyWillBe:</string>
+    <string name="money_explanation">May be opération has updated or Change Confirmation msg ..Please Valid Manually Succes</string>
+    <string name="money_device">FCFA</string>
+    <string name="buy_sms">Buy SMS</string>
+    <string name="buy_sms_failed">Buy SMS FAILED:</string>
+    <string name="buy_sms_succes">Buy SMS</string>
+    <string name="check_sms_count">Get SMS Remain and Start Server</string>
+    <string name="clean_buy_sms_error">Continuer Buy SMS</string>
+</resources>
